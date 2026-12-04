@@ -33,4 +33,4 @@ jobs:
       - name: Build DockerInstallerV0
         run: node make.js serverBuild --task DockerInstallerV0 --skipPrebuildSteps --BypassNpmAudit
       - name: Run official L0 suite
-        run: node make.js test --task DockerInstallerV0 --suite L0 --node 24
+        run: node make.js test --task DockerInstallerV0 --suite L0
